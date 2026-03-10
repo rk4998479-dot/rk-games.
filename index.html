@@ -258,6 +258,41 @@ body{
         📲 DOWNLOAD RK APP (APK)
     </a>
 </div>
+  <div style="text-align: center; margin: 20px 0; padding: 15px; background: rgba(255,255,255,0.05); border-radius: 15px;">
+    <p style="color: #ffcc00; font-weight: bold; margin-bottom: 10px;">Doston ke saath share karein: </p>
+    
+    <a href="whatsapp://send?text=Bhai, ye naya RK Games App download kar! Mast games hain bina install kiye: https://rk4998479-dot.github.io/RK-GAMES/" 
+       style="display: inline-block; margin: 5px; padding: 10px 20px; background: #25D366; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+       WhatsApp
+    </a>
+
+    <a href="https://www.facebook.com/sharer/sharer.php?u=https://rk4998479-dot.github.io/RK-GAMES/" 
+       target="_blank"
+       style="display: inline-block; margin: 5px; padding: 10px 20px; background: #1877F2; color: white; text-decoration: none; border-radius: 5px; font-weight: bold;">
+       Facebook
+    </a>
+
+    <button onclick="shareApp()" style="display: inline-block; margin: 5px; padding: 10px 20px; background: #ff4500; color: white; border: none; border-radius: 5px; font-weight: bold; cursor: pointer;">
+       More Share
+    </button>
+</div>
+
+<script>
+function shareApp() {
+    if (navigator.share) {
+        navigator.share({
+            title: 'RK Games Hub',
+            text: 'Bhai ye mast Gaming App hai, try kar!',
+            url: 'https://rk4998479-dot.github.io/RK-GAMES/'
+        }).then(() => {
+            console.log('Thanks for sharing!');
+        })
+        .catch(console.error);
+    } else {
+        alert("Aapka browser share support nahi karta, link copy karke bhejein!");
+    }
+}
+</script>
 <div class="footer">
   Made with ❤️ by Raj Kumar<br>
   © 2026 RK Games Studio<br><br>
@@ -893,3 +928,4 @@ animLoop();
 </body>
 
 </html>
+
